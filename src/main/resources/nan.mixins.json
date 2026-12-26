@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "nan.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ConnectionAccessor",
+    "PlayerAdvancementsMixin",
+    "PlayerListMixin",
+    "ServerPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

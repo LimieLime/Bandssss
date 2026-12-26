@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "nan",
+  "version": "${version}",
+  "name": "Nan",
+  "description": "Server-side Nan rod: reel it to rain ender pearls that spawn an army of fake-player warriors. Reel again to make them vanish.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["nan.NanMod"]
+  },
+  "mixins": ["nan.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
